@@ -1,0 +1,523 @@
+* {
+    margin: 0;
+}
+body {
+    background-color: #F4F4F4;
+}
+.opening {
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+    background-color: #F2F2F2;
+}
+.facebook {
+    display: flex;
+    gap: 30px;
+}
+.bluecollar1 {
+    background-color: white;
+}
+.bluecollar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 30px 7%;
+}
+.mailus {
+    display: flex;
+    gap: 60px;
+}
+.mail1 p {
+    padding-top: 2px;
+    font-size: 19px;
+    color: gray;
+}
+.mail1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+h2 {
+    font-weight: normal;
+    color: #1C2752;
+}
+.home {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 21px;
+    padding: 10px;
+    margin: 0px 7%;
+    background-color: #FFB342;
+}
+.home2 {
+    display: flex;
+    justify-content: space-between;
+    width: 55%;
+    padding-left: 40px;
+}
+.home1 {
+    color: white;
+}
+.questions {
+    padding: 20px 40px;
+    background-color: #1C2752;
+    color: white;
+}
+.recognized {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-image: url(./IMAGE\ \(19\).png);
+    height: 116vh;
+    background-repeat: no-repeat;
+    background-size: 100%;
+    color: white;
+    padding-left: 100px;
+}
+.improve {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #ffffff20;
+    font-size: 21px;
+    width: 45.5%;
+    padding-left: 20px;
+}
+.recognized h1 {
+    font-size: 70px;
+    font-weight: normal;
+    width: 50%;
+    padding-top: 50px;
+    padding-bottom: 30px;
+    color: white;
+}
+.recognized button, .electrical button {
+    width: 16.5%;
+    padding: 20px 40px;
+    font-size: 22px;
+    color: #1C2752;
+    background-color: #FFB342;
+    border: none;
+}
+.provide {
+    display: flex;
+    align-items: center;
+    padding: 100px 7%;
+    background-color: white;
+    gap: 50px;
+}
+.welcome, .welcome1, .welcome3 {
+    display: flex;
+    align-items: center;
+    background-color: #F4F4F4;
+    padding: 0 20px;
+    font-size: 21px;
+    gap: 10px;
+    margin-bottom: 30px;
+    width: 31%;
+}
+h4 {
+    color: #1C2752;
+    font-weight: normal;
+}
+.future h1, .offer h1, .electrical1 h1, .why h1, .work1 h1{
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+.future p, .p, .why p, .work p, .basic p, .price p{
+    font-size: 21px;
+    color: gray;
+    margin-top: 20px;
+}
+h1 {
+    font-weight: normal;
+    color: #1C2752;
+}
+.b {
+    width: 78%;
+}
+.w {
+    width: 90%;
+}
+.experiance {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.years {
+    margin-top: 30px;
+    background-color: #F4F4F4;
+    padding: 20px 50px;
+    padding-bottom: 40px;
+    width: 15%;
+    text-align: center;
+}
+.years h1 {
+    font-size: 80px;
+    color: #FFB342;
+}
+.years p {
+    margin-top: 0;
+    color: #1C2752;
+    font-size: 23px;
+}
+.for p{
+    margin-top: 13px !important;
+}
+.offer {
+    padding: 60px 0;
+    background-color: #FFB342;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 200px;
+}
+.welcome1 {
+    width: auto;
+}
+.offer p {
+    font-size: 21px;
+    color: #1C2752;
+}
+.commercial, .commercial1 {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    padding: 15px 50px;
+    gap: 10px;
+    margin: 40px 0;
+}
+.residential {
+    display: flex;
+    gap: 30px;
+}
+.residential p {
+    color: black;
+    font-size: 23px;
+}
+.commercial1 {
+    background-color: #FFB342;
+    border: 1px solid #1C2752;
+}
+.electrical {
+    padding: 70px;
+    margin: 0 8%;
+    display: flex;
+    align-items: center;
+    background-color: white;
+}
+.electrical button {
+    width: auto;
+    margin-top: 30px;
+}
+.electrical1 p {
+    font-size: 23px;
+    color: gray;
+    margin-top: 20px;
+    width: 80%;
+}
+.welcome2 {
+    display: flex;
+    justify-content: center;
+}
+.welcome3 {
+    width: auto;
+    background-color: white;
+}
+.h1 {
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+.p {
+    margin-top: 0;
+    text-align: center;
+}
+.air {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 40px 7%;
+    gap: 30px 0;
+}
+.service {
+    padding: 50px 0 50px 60px;
+    background-color: #1C2752;
+    width: 27%;
+}
+.service h2 {
+    margin-top: 20px;
+    color: #FFB342;
+    font-size: 29px;
+}
+.service p {
+    font-size: 22px;
+    color: #D2D2D2;
+    margin-top: 20px;
+    width: 90%;
+}
+.service .more {
+    color: white;
+    font-size: 23px;
+}
+.reason {
+    background-image: url(./IMAGE\ \(35\).png);
+    background-repeat: no-repeat;
+    width: 50%;
+    height: 116vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.reasonn {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    gap: 50px;
+    margin-bottom: 150px;
+    margin-top: 180px;
+    }
+.reason1 {
+    background-color: #1C2752DB;
+    width: 70%;
+    height: 67%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+.done {
+    display: flex;
+}
+.done h1 {
+    background-color: #FFB342;
+    padding: 20px;
+    font-size: 28px;
+    width: 70px;
+}
+.done p {
+    font-size: 28px;
+    color: white;
+    border-top: 1px solid #ffffff;
+    border-bottom: 1px solid #ffffff;
+    border-right: 1px solid #ffffff;
+    padding: 20px;
+    width: 250px;
+}
+.why {
+    width: 50%;
+}
+.why h1 {
+    width: 500px;
+}
+.why p {
+    width: 570px;
+}
+.years35 {
+    margin-top: 40px;
+    display: flex;
+    align-items: start;
+    gap: 20px;
+} 
+.years35 p {
+    margin-top: 10px;
+}
+.why .welcome1 {
+    width: 170px;
+}
+.work1 h1 {
+    width: 500px;
+}
+.work1 .welcome1 {
+    background-color: white;
+    width: 170px;
+} 
+.work {
+    display: flex;
+    margin: 0 7%;
+    gap: 180px;
+}
+.work p {
+    padding-top: 20px;
+    width: 550px;
+}
+.basic1 {
+    display: flex;
+    margin: 50px 7%;
+    justify-content: space-between;
+    align-items: center;
+
+}
+.basic {
+    align-items: center;
+    width: 25%;
+    background-color: white;
+    padding: 40px;
+}
+.plan {
+    display: flex;
+    align-items: end;
+    gap: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid lightgray;
+    width: 290px;
+}
+.visit {
+    display: flex;
+    align-items: end;
+    gap: 10px;
+}
+.basic button {
+    padding: 15px;
+    width: 290px;
+    margin-top: 50px;
+    font-size: 22px;
+    background-color: #FFB342;
+    border: none;
+    color: #1C2752;
+}
+.pricce {
+    display: flex;
+    margin: 0 7%;
+    margin-top: 50px;
+    margin-bottom: 100px;
+}
+.price {
+    display: flex;
+    align-items: start;
+}
+.subscribe1 {
+    display: flex;
+    background-color: #FFB342;
+    align-items: center;
+    padding: 0 7%;
+    gap: 200px;
+    padding-top: 150px;
+    padding-bottom: 50px;
+}
+.subscribe1 p {
+    color: #1C2752;
+    font-size: 21px;
+    width: 400px;
+}
+input {
+    width: 400px;
+    padding: 30px;
+    background-color: #FFB342;
+    border: 2px solid white;
+}
+::placeholder {
+    color: white;
+    font-size: 18px;
+}
+label {
+    font-size: 20px;
+    background-color: white;
+    padding: 26px 40px 30px 40px;
+    color: #1C2752;
+}
+.blue {
+    background-color: #1C2752;
+    padding: 0 7%;
+}
+.blue5 {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    border-bottom: 1px solid #4B557D;
+    padding-bottom: 30px;
+}
+.blue2 h2{
+    color: white;
+    margin-bottom: 5px;
+}
+.blue2 p {
+    color: white;
+    font-size: 18px;
+}
+.blue1 {
+    display: flex;
+    align-items: center;
+}
+.explore {
+    padding-bottom: 70px;
+}
+.explorre {
+    display: flex;
+    height: 45vh;
+    border-bottom: 1px solid #4B557D;
+}
+.explorre1 {
+    display: flex;align-self: flex-end;
+}
+.explore1 {
+    width: 350px;
+    padding-right: 30px;
+    align-self: flex-end;
+}
+.explore1 p, .quick p {
+    font-size: 20px;
+    color: white;
+}
+.quick1 {
+    display: flex;
+    gap: 120px;
+    padding-left: 70px;
+    padding-top: 40px;
+    padding-right: 70px;
+}
+.explore1 img {
+    margin-top: 50px;
+}
+.quick1 p, .utility p{
+    margin-bottom: 20px;
+}
+.quick1 h3, .utility h3 {
+    color: #FFB342;
+    font-size: 23px;
+    margin-bottom: 20px;
+    font-weight: normal;
+}
+.utility {
+    padding-top: 40px;
+    margin-left: 100px;
+}
+.blue5 {
+    padding-top: 50px;
+}
+hr {
+    height: 250px;
+    border-top: 1px solid #4B557D;
+    border-color: #4B557D;
+    position: relative;
+    right: 0;
+    top: 100px;
+}
+.hr {
+    height: 250px;
+    border-color: #4B557D;
+    position: relative;
+    left: 0;
+    top: 60px;
+}
+form {
+    display: flex;
+    gap: 0;
+}
+.basic1 h3 {
+    color: #1C2752;
+}
+.popular {
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+.popular p{
+    background-color: #FFB342;
+    padding: 2px;
+    color: #1C2752;
+}
